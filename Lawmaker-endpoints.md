@@ -93,19 +93,10 @@ youtube_id: "UCgLnvbKwu4B3navofj6Qvvw"}
 ### /state_legislator_id/[state abbreviation]/[lastname_firstname]
 - example:
 ```JavaScript 
-{
-chamber: "House",
-displayName: "David Stringer",
-district: "HD-01",
-email: "DSTRINGER@azleg.gov",
-in_office: true,
-party: "Republican",
-phone_capitol: "(602) 926-4838",
-state: "AZ",
-stateName: "Arizona",
-thp_id: "AZ-HD-01-00",
-url: ""
-}
+allen_john_m: {
+id: "AZ-HD-15-00",
+nameEntered: "John M Allen"
+},
 ```
 ### /state_legislators_data/[state abbreviation]/[thp_id]
 - thp_id format: [state abbreviation]-[chamber]-[district]-[index]
