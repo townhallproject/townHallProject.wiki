@@ -91,6 +91,7 @@ youtube_id: "UCgLnvbKwu4B3navofj6Qvvw"}
 
 ## State Legislatures 
 ### /state_legislator_id/[state abbreviation]/[lastname_firstname]
+- Purpose: same as mocID; to go from a user entered name to the thp_id;
 - example:
 ```JavaScript 
 allen_john_m: {
@@ -99,6 +100,7 @@ nameEntered: "John M Allen"
 },
 ```
 ### /state_legislators_data/[state abbreviation]/[thp_id]
+- Purpose: same as mocData; to get member data using the thp_id;
 - thp_id format: [state abbreviation]-[chamber]-[district]-[index]
 - example: 
 ```JavaScript 
