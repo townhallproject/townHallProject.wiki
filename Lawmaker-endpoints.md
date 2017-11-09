@@ -1,11 +1,11 @@
 Abbreviations: MOC = Member of Congress. 
 ## Federal 
-* **/mocID/[lastname_firstname]** 
+### /mocID/[lastname_firstname]
      - Purpose: To go from an MOC name to the govtrack_id. Members are redundant to capture multiple spellings, ie "Chuck Grassley" and "Charles Grassley" will both give you the same id. 
      - members are stored lastname_firstname.
      - To convert an entered name into a lookup key: 
 
-* **/mocData/[govtrack_id]**
+### /mocData/[govtrack_id]
       - Purpose: To get all the data about an MOC. 
       - Members are stored by govtrack_ids.
 ```JavaScript
@@ -74,7 +74,7 @@ youtube_id: "UCgLnvbKwu4B3navofj6Qvvw"}
 
 
 ## State Legislatures 
-* **/state_legislator_id/[state abbreviation]/[lastname_firstname]**
+### /state_legislator_id/[state abbreviation]/[lastname_firstname]
 - example:
 ```JavaScript 
 {
@@ -91,7 +91,7 @@ thp_id: "AZ-HD-01-00",
 url: ""
 }
 ```
-* **/state_legislators_data/[state abbreviation]/[thp_id]**
+### /state_legislators_data/[state abbreviation]/[thp_id]
 - thp_id format: [state abbreviation]-[chamber]-[district]-[index]
 - example: 
 ```JavaScript 
