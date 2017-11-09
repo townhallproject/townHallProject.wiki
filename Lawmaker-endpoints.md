@@ -1,5 +1,5 @@
 Abbreviations: MOC = Member of Congress. 
-### Federal 
+## Federal 
 * **/mocID/[lastname_firstname]** 
      - Purpose: To go from an MOC name to the govtrack_id. Members are redundant to capture multiple spellings, ie "Chuck Grassley" and "Charles Grassley" will both give you the same id. 
      - members are stored lastname_firstname.
@@ -73,7 +73,7 @@ youtube_id: "UCgLnvbKwu4B3navofj6Qvvw"}
 ```
 
 
-### State Legislatures 
+## State Legislatures 
 * **/state_legislator_id/[state abbreviation]/[lastname_firstname]**
 - example:
 ```JavaScript 
