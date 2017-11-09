@@ -1,13 +1,13 @@
 Abbreviations: MOC = Member of Congress. 
 ## Federal 
 ### /mocID/[lastname_firstname]
-     - Purpose: To go from an MOC name to the govtrack_id. Members are redundant to capture multiple spellings, ie "Chuck Grassley" and "Charles Grassley" will both give you the same id. 
-     - members are stored lastname_firstname.
-     - To convert an entered name into a lookup key: 
+- Purpose: To go from an MOC name to the govtrack_id. Members are redundant to capture multiple spellings, ie "Chuck Grassley" and "Charles Grassley" will both give you the same id. 
+- members are stored lastname_firstname.
+- To convert an entered name into a lookup key: 
 
 ### /mocData/[govtrack_id]
-      - Purpose: To get all the data about an MOC. 
-      - Members are stored by govtrack_ids.
+- Purpose: To get all the data about an MOC. 
+- Members are stored by govtrack_ids.
 ```JavaScript
 300019: {
 address: "513 Hart Senate Office Building Washington DC 20510",
