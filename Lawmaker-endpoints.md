@@ -15,10 +15,10 @@ Abbreviations: MOC = Member of Congress.
           memberKey = lastname + '_' + firstname + '_' + middlename;
         } else {
 //not ideal, but we had some members with two last names
-          memberKey = middlename + lastname.toLowerCase() + '_' + firstname.toLowerCase();
+          memberKey = middlename + lastname + '_' + firstname;
         }
       } else {
-        memberKey = nameArray[1].toLowerCase().replace(/\,/g, '') + '_' + nameArray[0].toLowerCase();
+        memberKey = lastname + '_' + firstname;
       }
 ```
 ### /mocData/[govtrack_id]
