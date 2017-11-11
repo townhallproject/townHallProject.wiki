@@ -39,6 +39,7 @@ displayName: "Tom Carper",                          //displayed on front-end
 district: "",
 domain: "www.carper.senate.gov",
 dw_nominate: -0.174,
+eventbrite_id: 8465725139,
 facebook: "tomcarper",                               //original THP data
 facebook_account: "tomcarper",                       //from proPublica API
 facebook_campaign_account: "TomCarperforDE",         // THP research 
