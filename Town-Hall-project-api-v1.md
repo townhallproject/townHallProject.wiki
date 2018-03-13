@@ -1,9 +1,9 @@
 Changes: 
-* Old: `State`, New: `stateName`, Value: full state name
-* Old: `StateAb`, New: `state`, Value: state abbreviation 
-* Old: `District`, New: `district`, Value: zero padded number (2 digits)
-* Old: `Party`, New: `party`, Value: Democratic/Republican/Independent	
-* Old: `Date`, New: `dateString`, Value: Human readable start date 	
+* Removing: `State`. Adding: `stateName`, Value: full state name
+* Removing: `StateAb`. Adding: `state`, Value: state abbreviation 
+* Removing: `District`. Adding: `district`, Value: zero padded number (2 digits)
+* Removing: `Party`. Adding: `party`, Value: Democratic/Republican/Independent	
+* Removing: `Date`. Adding: `dateString`, Value: Human readable start date 	
 
 Town Hall Object:
 ```JavaScript 
