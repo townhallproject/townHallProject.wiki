@@ -7,4 +7,4 @@
 | Events held by activists | activism      |  #ec955a|
 | Online or phone events | tele      | #73b94c|
 | Campaign Events | campaign      |  #d7bd40|
-| MFOL Events | mfol      |  #|
+| MFOL Events | mfol      |  #1b4886 |
