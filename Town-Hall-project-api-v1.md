@@ -1,6 +1,6 @@
 Multiple member events:
 ```JavaScript
-Members:[
+members:[
 { party: Republican/Democratic,
   chamber: upper/lower, 
   govtrack_id: id,
