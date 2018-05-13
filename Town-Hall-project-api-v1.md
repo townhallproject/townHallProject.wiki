@@ -1,3 +1,19 @@
+Multiple member events:
+```JavaScript
+Members:[
+{ party: Republican/Democratic,
+  chamber: upper/lower, 
+  govtrack_id: id,
+  displayName: name,
+  state: state,
+  district: number
+  
+}],
+districts: {
+  [state]: districts[]
+},
+```
+
 Changes: 
 * Removing: `State`. Adding: `stateName`, Value: full state name
 * Removing: `StateAb`. Adding: `state`, Value: state abbreviation 
