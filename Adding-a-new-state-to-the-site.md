@@ -16,6 +16,9 @@ Time: 10mins
 
 Time: 1 hour 
 
+3. Add link to dropdown menu 
+```<a href="/[STATE_NAME.toLowerCase()]" class="stateNav-[STATE_NAME]">[STATE_NAME]</a>```
+
 ### DATABASE
 1. Add state legislatures to `state_legislators_data/[STATE_ABR]` and `state_legislators_data_ids/[STATE_ABR]` for new state.
 Time: requires spreadsheet of the state legislators. 
