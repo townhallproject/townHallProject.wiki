@@ -1,18 +1,23 @@
 ### FRONT END
 1. To make sure routing works in `firebase.json` add to 
  ```  "rewrites": [
-      {
-        "source": "/[STATE_NAME}",
-        "destination": "/index.html"
-      },
-```
+       {
+         "source": "/[STATE_NAME}",
+         "destination": "/index.html"
+       },
+ ```
 Add variations of the name.
+
 Time: 10mins
+
 2. Add logo for the state in Images/[STATE_ABR]:
-`THP_logo_inverse.png`
-`state-icon.png`
+    *`THP_logo_inverse.png`
+    *`state-icon.png`
+
 Time: 1 hour 
 
 ### DATABASE
 1. Add state legislatures to `state_legislators_data/[STATE_ABR]` and `state_legislators_data_ids/[STATE_ABR]` for new state.
-Time: requires spreadsheet of the state legislators. 30min - 2 hours
+Time: requires spreadsheet of the state legislators. 
+
+Time: 30min - 2 hours
