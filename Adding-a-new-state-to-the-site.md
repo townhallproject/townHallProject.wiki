@@ -28,3 +28,6 @@ Time: 1 hour
 Time: requires spreadsheet of the state legislators. 
 
 Time: 30min - 2 hours
+
+### SUBMISSION FORM
+1. Add state tab for entering events 
