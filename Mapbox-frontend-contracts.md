@@ -8,3 +8,4 @@
 | Online or phone events | tele      | #73b94c|
 | Campaign Events | campaign      |  #d7bd40|
 | MFOL Events | mfol      |  #1b4886 |
+| HR 1 Events | hr-one      |  TBD |
