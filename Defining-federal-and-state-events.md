@@ -1,5 +1,5 @@
 #### key: `chamber`
-options: 'upper'/'lower'/'statewide'(only for state events, ie governor) /'nationwide'
+options: 'upper'/'lower'/'statewide'(only for state events, ie governor) /'nationwide'/'citywide'
 
 #### key: `level`
 options: 'state'/'federal'
