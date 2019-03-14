@@ -9,3 +9,4 @@
 | Campaign Events | campaign      |  #d7bd40|
 | MFOL Events | mfol      |  #1b4886 |
 | HR 1 Events | hr-one      |  TBD |
+| Next-Gen | next-gen      |  #ef4822 |
