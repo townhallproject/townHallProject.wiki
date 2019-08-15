@@ -5,4 +5,4 @@ options: 'upper'/'lower'/'statewide'(only for state events, ie governor) /'natio
 options: 'state'/'federal'/'city'
 
 #### key: `district`
-[optional] zero padded number as a string 
+[optional] zero padded number as a string OR string for state legs ie 'HD-21`
