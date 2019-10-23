@@ -8,7 +8,7 @@ moment(th.dateObj).tz(tzString).format()
 ```
 2. Convert to local time if you know the zone name  
 ```JavaScript
-event.zoneName = 'America/New_York'`  
+event.zoneName = 'America/New_York'  
 moment(event.timeStart).tz(event.zoneName).format('MMMM Do YYYY, h:mm a z')
 ```
 3. Convert to local time from date time stamp with offset but no timezone name. 
